@@ -24,6 +24,5 @@ COPY README.md .env.example ./
 RUN mkdir -p /app/data/storage /app/data/renders
 
 EXPOSE 3000
-VOLUME ["/app/data"]
 
 CMD ["node", "server.js"]
